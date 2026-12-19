@@ -1,8 +1,8 @@
-Copyright © 2026 Seth J. Gillespie. All rights reserved.
+Copyright © 2026 sjg-2026. All rights reserved.
 
 "The Name Game: What Hollywood Thinks About Seth" — manuscript, book edition,
 interactive dashboard, and all associated text and design in this repository
-— is the copyrighted work of Seth J. Gillespie.
+— is the copyrighted work of sjg-2026.
 
 No part of this work may be reproduced, distributed, or transmitted in any
 form or by any means, including photocopying, recording, or other electronic
@@ -15,4 +15,4 @@ this work are analyzed as commentary and criticism under fair-use principles.
 All related trademarks and character names remain the property of their
 respective owners.
 
-For permissions, contact: seth@sethgillespie.com
+For permissions, open an issue at https://github.com/sjg-2026/seth-book/issues
