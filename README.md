@@ -12,4 +12,4 @@ The dashboard is live on GitHub Pages: https://sjg-2026.github.io/seth-book/
 `book.html` and the PDF sit alongside it.
 
 ## Copyright
-Copyright © 2026 Seth J. Gillespie. All rights reserved. See [LICENSE.txt](LICENSE.txt).
+Copyright © 2026 sjg-2026. All rights reserved. See [LICENSE.txt](LICENSE.txt).
